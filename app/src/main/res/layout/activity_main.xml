@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Bộ đếm cờ -->
+    <TextView
+        android:id="@+id/flagCounter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cờ còn lại: 10"
+        android:textSize="18sp"
+        android:layout_margin="8dp"/>
+
+    <!-- Bảng game -->
+    <com.example.myapplication.GameView
+        android:id="@+id/gameView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF"/>
+
+    <!-- Nút Reset -->
+    <Button
+        android:id="@+id/resetButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reset"/>
+</LinearLayout>
